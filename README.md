@@ -13,6 +13,8 @@
 
 </div>
 
+<p align="center"><img src="docs/captura-biblioteca.png" alt="RetroHub" width="820"/></p>
+
 ## 💡 Por que este projeto existe
 
 Cada emulador tem a sua janela, o seu jeito de abrir jogo e o seu menu. Eu queria abrir tudo de um lugar só, do sofá, com o controle - como num console.
